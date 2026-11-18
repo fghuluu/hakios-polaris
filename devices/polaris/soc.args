@@ -1,0 +1,45 @@
+# SoC facts for polaris (sdm845), read out of the phone's own device tree
+# (tmp/polaris.dtb, pulled from the stock boot image) and, where 4.9's tree has no
+# node for it, from sdm845's mainline device tree.
+#
+# 4.9 has no qcom,ipcc and no qcom,rpmh-rsc node: this is the RPM/GLINK generation,
+# with RPMh's TCS block described as qcom,tcs-drv instead.
+
+# IPA: registers are 0x40000 into the qcom,ipa region
+soc_ipa_base=0x1e40000
+soc_gsi_base=0x1e04000
+
+# AOSS mailbox (qcom,qmp-aop@c300000)
+soc_aoss=0xc300000
+
+# apps SMMU (apps-smmu@0x15000000)
+soc_apps_smmu=0x15000000
+
+# SMEM (qcom,smem@86000000, 2 MB, reserved no-map)
+soc_smem=0x86000000
+soc_smem_size=0x200000
+
+# IMEM (msm-imem@146bf000, rounded down to its 2 MB block)
+soc_imem=0x14600000
+
+# RPMh: the APPS RSC block. 0x179e0000 in the device tree is where its TCS
+# command registers sit; the RSC itself starts at 0x179c0000.
+soc_rsc=0x179c0000
+
+# RPMh command DB, the region the firmware fills for resource requests.
+# Not in 4.9's tree; sdm845 mainline reserves it at 0x86d00000.
+soc_cmd_db=0x86d00000
+
+# modem: modem_region@0x8e400000 (120 MB), loaded from /vendor/firmware_mnt
+soc_mpss_mem=0x8e400000
+
+# IPA SMMU stream IDs, from the qcom,ipa iommus = <&apps_smmu 0x720 0>
+soc_ipa_stream=0x720
+soc_ipa_stream_uc=0x722
+
+# PAS ids: IPA FWS is 0xf in the tree; the modem's is 1 on sdm845
+# (the 4.9 tree leaves it out -- the downstream driver has it hard-coded)
+soc_pas_ipa=0xf
+soc_pas_mpss=0x1
+
+soc_ipa_fw=ipa_fws
