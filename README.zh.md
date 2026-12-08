@@ -12,6 +12,8 @@
 
 ## 仓库
 
+**本仓库**是 [hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel) 的一份副本——内核、公共驱动、引导加载器、用户空间与工具——并在 `devices/polaris` 下增加了小米 MIX 2S（polaris，骁龙 845）的移植。下表列出该项目的各个仓库。
+
 | 仓库 | 内容 |
 |---|---|
 | [hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel) | **公共部分**：内核移植、所有公共驱动、引导加载器、用户空间、工具、本文档以及 `devices/qemu` |

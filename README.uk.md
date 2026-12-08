@@ -19,6 +19,10 @@
 
 ## Репозиторії
 
+**Це дерево** — копія [hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel): ядро, спільні драйвери, завантажувач, простір
+користувача та інструменти, з портом на Xiaomi MIX 2S (polaris, Snapdragon 845), доданим у `devices/polaris`. Таблиця нижче перелічує
+репозиторії проєкту.
+
 | Репозиторій | Вміст |
 |---|---|
 | [hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel) | **спільний**: порт ядра, усі спільні драйвери, завантажувач, користувацький простір, інструменти, ця документація і `devices/qemu` |

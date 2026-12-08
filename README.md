@@ -19,6 +19,10 @@ Start with [Getting started](docs/getting-started/index.md), [On the phone](docs
 
 ## Repositories
 
+**This tree** is a copy of [hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel) — the kernel, the common drivers, the loader,
+user space and the tools — with the Xiaomi MIX 2S (polaris, Snapdragon 845) port added under `devices/polaris`. The table below lists the
+project's repositories.
+
 | Repository | Contents |
 |---|---|
 | [hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel) | **common**: the kernel port, every common driver, the loader, user space, the tools, this documentation, and `devices/qemu` |
