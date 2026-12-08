@@ -1,4 +1,4 @@
-# HakiOS
+# HakiOS: the common tree, and the Xiaomi MIX 2S (polaris)
 
 English · [中文](README.zh.md) · [Українська](README.uk.md)
 
@@ -9,19 +9,18 @@ Android.
 
 **Documentation:** [docs/](docs/index.md), and the site, [hackios-web.vercel.app](https://hackios-web.vercel.app).
 
-**Status:** the window server draws through Metal on the Adreno 642L, two ways. On the POCO X5 Pro 5G, hakios-metal: page
-swipes 110 to 115 frames a second, Settings' scroll 118, the home button 106, rendering at 828x1792 stretched to the panel; 101, about 90 and about 90 at the full 1125x2436. UniXNU's Metal on Vulkan: swipes 50 to 57, scroll 41. The panel is 120 Hz,
-and **120 frames a second has not been reached**. [Metal on the Adreno](docs/reference/metal.md),
-[the measurements](docs/reference/metal-measurements.md).
+On the POCO X5 Pro 5G the window server draws through Metal on the Adreno 642L, two ways: `hakios-metal` holds 110 to 115 frames a second
+for a page swipe, 118 for Settings' scroll, 106 for the home button, rendering at 828x1792 and stretched to the panel — 101, about 90 and
+about 90 at the full 1125x2436; UniXNU's Metal on Vulkan gets 50 to 57 and 41. The panel is 120 Hz, and **120 frames a second has not been
+reached**. [Metal on the Adreno](docs/reference/metal.md), [the measurements](docs/reference/metal-measurements.md).
 
 Start with [Getting started](docs/getting-started/index.md), [On the phone](docs/getting-started/phone.md) or
 [Port a device](docs/porting/index.md). What works, part by part: [the documentation's front page](docs/index.md#what-works).
 
 ## Repositories
 
-**This tree** is a copy of [hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel) — the kernel, the common drivers, the loader,
-user space and the tools — with the Xiaomi MIX 2S (polaris, Snapdragon 845) port added under `devices/polaris`. The table below lists the
-project's repositories.
+This checkout is the common repository, [`hakios-xnu-kernel`](https://github.com/oosexgang/hakios-xnu-kernel), with one phone's port
+added: the Xiaomi MIX 2S (polaris, Snapdragon 845), in `devices/polaris/`. The rest of the project is here:
 
 | Repository | Contents |
 |---|---|

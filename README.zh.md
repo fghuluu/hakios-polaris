@@ -1,4 +1,4 @@
-# HakiOS
+# HakiOS：公共树，以及小米 MIX 2S（polaris）
 
 [English](README.md) · 中文 · [Українська](README.uk.md)
 
@@ -6,13 +6,13 @@
 
 **文档：** [docs/](docs/index.md)（英文），以及网站 [hackios-web.vercel.app](https://hackios-web.vercel.app)。
 
-**当前状态：** 窗口服务器通过 Metal 在 Adreno 642L 上绘制，有两条路径。在 POCO X5 Pro 5G 上，hakios-metal：翻页每秒 110 至 115 帧，Settings 滚动 118 帧，主屏幕按钮 106 帧（以 828x1792 渲染并拉伸到面板；完整 1125x2436 时为 101、约 90、约 90）。UniXNU 的 Metal on Vulkan：翻页 50 至 57 帧，滚动 41 帧。屏幕是 120 Hz，**尚未达到每秒 120 帧**。[Adreno 上的 Metal](docs/reference/metal.md)，[测量结果](docs/reference/metal-measurements.md)。
+在 POCO X5 Pro 5G 上，窗口服务器通过 Metal 在 Adreno 642L 上绘制，有两条路径：`hakios-metal` 翻页每秒 110 至 115 帧，Settings 滚动 118 帧，主屏幕按钮 106 帧，以 828x1792 渲染并拉伸到面板——完整 1125x2436 时为 101、约 90、约 90；UniXNU 的 Metal on Vulkan 翻页 50 至 57 帧、滚动 41 帧。屏幕是 120 Hz，**每秒 120 帧尚未达到**。[Adreno 上的 Metal](docs/reference/metal.md)，[测量结果](docs/reference/metal-measurements.md)。
 
 从 [Getting started](docs/getting-started/index.md)、[On the phone](docs/getting-started/phone.md) 或 [Port a device](docs/porting/index.md) 开始。各部分的工作情况：[文档首页](docs/index.md#what-works)。
 
 ## 仓库
 
-**本仓库**是 [hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel) 的一份副本——内核、公共驱动、引导加载器、用户空间与工具——并在 `devices/polaris` 下增加了小米 MIX 2S（polaris，骁龙 845）的移植。下表列出该项目的各个仓库。
+本仓库是公共仓库 [hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel)，并加入了一台手机的移植：小米 MIX 2S（polaris，骁龙 845），在 `devices/polaris/` 下。项目的其余部分是：
 
 | 仓库 | 内容 |
 |---|---|

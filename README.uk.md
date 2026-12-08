@@ -1,4 +1,4 @@
-# HakiOS
+# HakiOS: спільне дерево і Xiaomi MIX 2S (polaris)
 
 [English](README.md) · [中文](README.zh.md) · Українська
 
@@ -9,19 +9,18 @@
 
 **Документація:** [docs/](docs/index.md) (англійською) і сайт [hackios-web.vercel.app](https://hackios-web.vercel.app).
 
-**Стан:** віконний сервер малює через Metal на Adreno 642L, двома шляхами. На POCO X5 Pro 5G hakios-metal: гортання
-сторінок 110–115 кадрів на секунду, прокручування в Settings 118, кнопка «додому» 106, рендер 828x1792, розтягнутий на панель; 101, близько 90 і близько 90 на повних 1125x2436. Metal поверх Vulkan від UniXNU: гортання 50–57, прокручування 41.
-Панель працює на 120 Гц, і **120 кадрів на секунду не досягнуто**. [Metal на Adreno](docs/reference/metal.md),
-[вимірювання](docs/reference/metal-measurements.md).
+На POCO X5 Pro 5G віконний сервер малює через Metal на Adreno 642L, двома шляхами: `hakios-metal` тримає 110–115 кадрів на секунду під час
+гортання сторінок, 118 — прокручування в Settings, 106 — кнопка «додому», з рендером 828x1792, розтягнутим на панель; 101, близько 90 і
+близько 90 на повних 1125x2436; Metal поверх Vulkan від UniXNU — 50–57 і 41. Панель працює на 120 Гц, і **120 кадрів на секунду не
+досягнуто**. [Metal на Adreno](docs/reference/metal.md), [вимірювання](docs/reference/metal-measurements.md).
 
 Почніть із [Getting started](docs/getting-started/index.md), [On the phone](docs/getting-started/phone.md) або
 [Port a device](docs/porting/index.md). Що працює, по частинах: [головна сторінка документації](docs/index.md#what-works).
 
 ## Репозиторії
 
-**Це дерево** — копія [hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel): ядро, спільні драйвери, завантажувач, простір
-користувача та інструменти, з портом на Xiaomi MIX 2S (polaris, Snapdragon 845), доданим у `devices/polaris`. Таблиця нижче перелічує
-репозиторії проєкту.
+Це дерево — спільний репозиторій [hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel) з портом однієї моделі: Xiaomi MIX 2S
+(polaris, Snapdragon 845), у `devices/polaris/`. Решта проєкту — тут:
 
 | Репозиторій | Вміст |
 |---|---|
